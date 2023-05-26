@@ -96,6 +96,32 @@ The service layer contains all relevant services, that work as a central control
 | delete_ils_perception_answers | uow, questionnaire_id | empty dict | This function deletes the ils perceptiondimension answers from the DB. |
 | delete_ils_processing_answers | uow, questionnaire_id | empty dict | This function deletes the ils processing dimension answers from the DB. |
 | delete_ils_understanding_answers | uow, questionnaire_id | empty dict | This function deletes the ils understanding dimension answers from the DB. |
+| delete_learning_element | uow, course_id, topic_id, learning_element_id | empty dict | This function deletes a learning element from the system. |
+| delete_learning_path | uow, learning_path_id | empty dict | This function deletes a learning path from the system. |
+| delete_learning_paths | uow, student_id | empty dict | This function deletes all learning paths for a student. |
+| delete_learning_path_learning_element | uow, learning_path_id | empty dict | This function deletes the entries for the learning elements within a learning path. |
+| delete_learning_path_topic | uow, learning_path_id | empty dict | This function deletes the entries for the topics within a leanring path. |
+| delete_list_k | uow, questionnaire_id | empty dict | This function deletes the LIST-K answers from the DB. |
+| delete_questionnaire | uow, questionnaire_id | empty dict | This function deletes the questionnaire for a student. |
+| delete_settings | uow, user_id | empty dict | This function deletes the settings for a user. |
+| delete_student | uow, user_id | empty dict | This function deletes a student user. |
+| delete_teacher | uow, user_id | empty dict | This function deletes a teacher user. |
+| delete_teacher_course | uow, teacher_id | empty dict | This function removes a teacher from a course. |
+| delete_user | uow, user_id, lms_user_id | empty dict | This function deletes a user from the system. |
+| delete_knowledge | uow, characteristic_id | empty dict | This function deletes the knowledge characteristic of a student. |
+| delete_learning_analytics | uow, characteristic_id | empty dict | This function deletes the learning analytics characteristic of a student. |
+| delete_learning_characteristics | uow, student_id | empty dict | This function deletes the learning characteristics of a student. |
+| delete_learning_strategy | uow, characteristic_id  | empty dict | This function deletes the learning strategy of a student. |
+| delete_learning_style | uow, characteristic_id  | empty dict | This function deletes the learning style of a student. |
+| delete_student_course | uow, student_id | empty dict | This function removes a student from a course. |
+| delete_student_learning_element | uow, student_id | empty dict | This function deletes the student-learning-element-connection. |
+| delete_student_learning_element_visit | uow, student_id | empty dict | This function removes all visits of a learning element for a student. |
+| delete_student_topic | uow, student_id | empty dict | This function deletes the student-topic-connection. |
+| delete_student_topic_visit | uow, student_id | empty dict | This function removes all visits of a topic for a student. |
+| delete_topic | uow, topic_id | empty dict | This function deletes a topic from the system. |
+| delete_topic_learning_element_by_topic | uow, topic_id | This function removes the topic-learning-element-connection based on the topic id. |
+| delete_topic_learning_element_by_learning_element | uow, learning_element_id | This function removes the topic-learning-element-connection based on the learning elementid. |
+
 
 ***
 
