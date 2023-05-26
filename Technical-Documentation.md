@@ -119,8 +119,8 @@ The service layer contains all relevant services, that work as a central control
 | delete_student_topic | uow, student_id | empty dict | This function deletes the student-topic-connection. |
 | delete_student_topic_visit | uow, student_id | empty dict | This function removes all visits of a topic for a student. |
 | delete_topic | uow, topic_id | empty dict | This function deletes a topic from the system. |
-| delete_topic_learning_element_by_topic | uow, topic_id | This function removes the topic-learning-element-connection based on the topic id. |
-| delete_topic_learning_element_by_learning_element | uow, learning_element_id | This function removes the topic-learning-element-connection based on the learning elementid. |
+| delete_topic_learning_element_by_topic | uow, topic_id | empty dict | This function removes the topic-learning-element-connection based on the topic id. |
+| delete_topic_learning_element_by_learning_element | uow, learning_element_id | empty dict | This function removes the topic-learning-element-connection based on the learning elementid. |
 
 
 ***
