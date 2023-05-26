@@ -100,5 +100,6 @@ The service layer contains all relevant services, that work as a central control
 ***
 
 ## Abbreviations
-lms: Learning Management System
-uow: Unit of Work
+
+* lms: Learning Management System
+* uow: Unit of Work
