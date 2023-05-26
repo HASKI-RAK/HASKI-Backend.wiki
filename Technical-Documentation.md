@@ -93,8 +93,9 @@ The service layer contains all relevant services, that work as a central control
 | delete_course_topic_by_course | uow, course_id | empty dict | This function deletes all topics belonging to a course based on the course id. |
 | delete_course_topic_by_topic | uow, topic_id | empty dict | This function deletes all topics belonging to a course based on the topic id. |
 | delete_ils_input_answers | uow, questionnaire_id | empty dict | This function deletes the ils input dimension answers from the DB. |
-| delete_ils_input_answers | uow, questionnaire_id | empty dict | This function deletes the ils input dimension answers from the DB. |
-| delete_ils_input_answers | uow, questionnaire_id | empty dict | This function deletes the ils input dimension answers from the DB. |
+| delete_ils_perception_answers | uow, questionnaire_id | empty dict | This function deletes the ils perceptiondimension answers from the DB. |
+| delete_ils_processing_answers | uow, questionnaire_id | empty dict | This function deletes the ils processing dimension answers from the DB. |
+| delete_ils_understanding_answers | uow, questionnaire_id | empty dict | This function deletes the ils understanding dimension answers from the DB. |
 
 ***
 
