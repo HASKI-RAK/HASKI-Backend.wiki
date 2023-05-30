@@ -121,6 +121,55 @@ The service layer contains all relevant services, that work as a central control
 | delete_topic | uow, topic_id | empty dict | This function deletes a topic from the system. |
 | delete_topic_learning_element_by_topic | uow, topic_id | empty dict | This function removes the topic-learning-element-connection based on the topic id. |
 | delete_topic_learning_element_by_learning_element | uow, learning_element_id | empty dict | This function removes the topic-learning-element-connection based on the learning elementid. |
+| get_course_by_id | uow, user_id, lms_user_id, course_id | dict of class course | This function returns the data for a specific course. |
+| get_courses_by_student_id | uow, user_id, lms_user_id, student_id | dict of class course | This function returns a list of all courses a student is in. |
+| get_courses_for_teacher | uow, user_id, teacher_id | dict of class course | This function returns a list of courses for a teacher. |
+| get_course_topic_by_course | uow, course_id | dict of class course_topic | This function returns all topics for a specific course based on the course id. |
+| get_course_topic_by_topic| uow, topic_id | dict of class course_topic | This function returns all topics for a specific course based on the topic id. |
+| get_knowledge | uow, characteristic_id | dict of class knowledge | This function returns the knowledge dimension of a student. |
+| get_knowledge_by_student_id | uow, student_id | dict of class knowledge | This function returns the knowledge dimension of a student based on the student id. |
+| get_learning_analytics | uow, characteristic_id | dict of class learning_analytics | This function returns the learning analytics dimension of a student. |
+| get_learning_analytics_by_student_id | uow, student_id | dict of class learning_analytics | This function returns the learning analytics dimension of a student based on the student id. |
+| get_learning_characteristics | uow, student_id, user_id, lms_user_id | dict of class learning_characteristics | This function returns the learning characteristics of a student. |
+| get_learning_element_by_id | uow, user_id, lms_user_id, student_id, course_id, topic_id, learning_element_id | dict of class learning_element | This function returns the details about a learning element. |
+| get_learning_elements_for_course_id | uow, user_id, lms_user_id, student_id, course_id | dict of class learning_element | This function returns a list of learning elements within a course. |
+| get_learning_elements_for_course_and_topic_id | uow, user_id, lms_user_id, student_id, course_id, topic_id | dict of class learning_element | This function returns a list of learning elements within a course and for a specific topic. |
+| get_learning_elements_for_topic_id | uow, topic_id | dict of class learning element | This function returns a list of learning elements within a specific topic. |
+| get_learning_element_recommendation | uow, user_id, lms_user_id, student_id, course_id, topic_id | dict of class learning element | This function returns the learning element within a topic, that is the next recommended for a user (next in path that is not yet done). |
+| get_learning_path | uow, user_id, lms_user_id, student_id, course_id, topic_id | dict of class learning_path | This function returns the saved learning path of a student from the DB. |
+| get_learning_paths | uow, student_id | dict of class learning path | This function returns a list of all learning paths for a student. |
+| get_learning_strategy | uow, characteristic_id | dict of class learning_strategy | This funtion returns the learning strategy dimension for a student. |
+| get_learning_strategy_by_student_id | uow, student_id | dict of class learning_strategy | This function returns the learning strategy dimension for a student based on the student id. |
+| get_learning_style | uow, characteristic_id | dict of class learning_style | This function returns the learning style dimension for a student. |
+| get_learning_style_by_student_id | uow, student_id | dict of class learning_style | This function returns the learning style dimension for a student based on the student id. |
+| get_sub_topic_by_topic_id | uow, user_id, lms_user_id, student_id, course_id, topic_id | dict of class topic | This function returns a list of all sub-topics for a specific topic. |
+| get_topic_by_id | uow, user_id, lms_user_id, course_id, student_id, topic_id | dict of class topic | This function returns the detailed information for a topic. |
+| get_topics_by_student_and_course_id | uow, user_id, lms_user_id, student_id, course_id | dict of class topic | This function returns a list of topics within a course and infos for a student. |
+| get_topics_for_course_id | uow, course_id | dict of class topic | This function returns a list of topics for a course. |
+| get_topic_learning_element_by_topic | uow, topic_id | dict of topic_learning_element | This function returns a list of topic and learning element connections by the topic id. |
+| get_topic_learning_element_by_learning_element | uow, learning_element_id | dict of topic_learning_element | This function returns a list of topic and learning element connections by the learning element id. |
+| get_users_by_admin | uow, user_id, lms_user_id | dict of class user | This function returns a list of all users for the same university as the admin is in. |
+| get_settings_for_user | uow, user_id | dict of class settings | This function returns the settings for a user. |
+| get_user_by_id | uow, user_id, lms_user_id | dict of class user | This function returns the details for a user. |
+| reset_knowledge | uow, user_id, lms_user_id, characteristic_id | dict of class knowledge | This function resets the knowledge dimension for a student to its default values based on the characteristic id. |
+| reset_knowledge_by_student_id | uow, user_id, lms_user_id, student_id | dict of class knowledge | This function resets the knowledge dimension for a student to its default value based on the student id. |
+| reset_learning_analytics | uow, user_id, lms_user_id, characteristic_id | dict of class learning_analytics | This function resets the learning analytics dimension for a student to its default values based on the characteristic id. |
+| reset_learning_analytics_by_student_id | uow, user_id, lms_user_id, student_id | dict of class learning_analytics | This function resets the learning analytics dimension for a student to its default values based on the student id. |
+| reset_learning_characteristics | uow, user_id, lms_user_id, student_id | dict of class leanring_charcteristic | This function resets all learning characteristic dimensions for a student to its default value. |
+| reset_learning_strategy | uow, user_id, lms_user_id, characteristic_id | dict of class learning_strategy | This function resets the learning strategy dimension of a student to its default values based on the characteristic id. |
+| reset_learning_strategy_by_student_id | uow, user_id, lms_user_id, student_id | dict of class learning_strategy | This function resets the learning strategy dimension of a student to its default values based on the student id. |
+| reset_learning_style | uow, user_id, lms_user_id, characteristic_id | dict of class learning style | This function resets the learning style dimension of a student to its default values based on the characteristic id. |
+| reset_learning_style_by_student_id | uow, user_id, lms_user_id, student_id | dict of class learning style | This function resets the learning style dimension of a student to its default values based on the student id. |
+| reset_settings | uow, user_id | dict of class settings | This function resets the settings of a user to its default values. |
+| update_course | uow, course_id, lms_id, name, university | dict of class course | This function updates the detailed information about a course. |
+| update_learning_element | uow, learning_element_id, lms_id, activity_type, classification, name, created_by, created_at, last_updated, university | dict of class learning_element | This function updates the detailed information about a learning element. |
+| update_learning_style_by_student_id | uow, user_id, lms_user_id, student_id, perception_dimension, perception_value, input_dimension, input_value, processing_dimension, processing_value, understanding_dimension, understanding_value | dict of class learning style | This function updates the learning style of a student. |
+| update_previous_learning_element_visit | uow, student_id, visit_time | -/- | This function updates a student learning element visit with the visit end time (visit start time of the next element). |
+| update_previous_topic_visit | uow, student_id, visit_time | -/- | This function updates a student topic visit with the visit end time (visit start time of the next topic). |
+| update_settings_for_user | uow, user_id, theme, pswd | dict of class settings | This function updates the settings of a user. |
+| update_student_learning_element | uow, student_id, learning_element_id, visit_time | -/- | This function adds a new visit to a learning element by a student. |
+| update_topic | uow, topic_id, lms_id, is_topic, parent_id, contains_le, name, university, created_by, created_at, last_updated | dict of class topic | This function updates the detailed information about a topic. |
+| update_user | uow, user_id, lms_user_id, name, university | dict of class user | This function updates the information about a user. |
 
 
 ***
