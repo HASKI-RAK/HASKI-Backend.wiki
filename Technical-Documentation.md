@@ -5,6 +5,7 @@ Here, you can find all relevant technical documentation for the HASKI Backend.
 # Table of contents
 * [Abbreviations](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#abbreviations)
 * [API Endpoints](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#api-endpoints)
+* [Database](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#database)
 * [Domain Layer](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#domain-layer)
     * [Domain Model](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#domain-model)
     * [Learners Model](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#learners-model)
@@ -61,6 +62,12 @@ The API Endpoints are created using REST. The OpenAPI Specification can be found
 | /user/<user_id>/<lms_user_id>/admin/<admin_id>/user | GET | Get a list of all users as admin | Admin exists |
 | /user/<user_id>/<lms_user_id>/admin/<admin_id>/logs | GET | Get all logs of the system as admin | Admin exists |
 | /user/<user_id>/<lms_user_id>/teacher/<teacher_id>/course | GET | Get all courses for a teacher | Techer and courses exist, Teacher in course |
+
+***
+
+## Database
+
+![HASKI_DB_Schema_Farbe](https://github.com/HASKI-RAK/HASKI-Backend/assets/49634213/a08b259e-e500-402e-8f4e-71d6d6cd7016)
 
 ***
 
