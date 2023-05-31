@@ -3,9 +3,16 @@ Here, you can find all relevant technical documentation for the HASKI Backend.
 ***
 
 # Table of contents
+* [Abbreviations](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#abbreviations)
 * [API Endpoints](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#api-endpoints)
 * [Service Functions](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#service-functions)
-* [Abbreviations](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#abbreviations)
+
+***
+
+## Abbreviations
+
+* lms: Learning Management System
+* uow: Unit of Work
 
 ***
 
@@ -173,8 +180,3 @@ The service layer contains all relevant services, that work as a central control
 
 
 ***
-
-## Abbreviations
-
-* lms: Learning Management System
-* uow: Unit of Work
