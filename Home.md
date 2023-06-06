@@ -34,7 +34,7 @@ Within the source files, there are scripts provided, that will help you to manag
 
 ***
 
-## Development Guidelines
+# Development Guidelines
 We will follow some Gudielines for the Development.
 These are:
 
