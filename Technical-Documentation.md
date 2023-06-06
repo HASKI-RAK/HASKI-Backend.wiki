@@ -11,7 +11,9 @@ Here, you can find all relevant technical documentation for the HASKI Backend.
     * [Learners Model](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#learners-model)
     * [Tutoring Model](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#tutoring-model)
     * [User Administration](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#user-administration)
+* [Repository](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#repository)
 * [Service Functions](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#service-functions)
+* [Unit of Work](https://github.com/HASKI-RAK/HASKI-Backend/wiki/Technical-Documentation#unit-of-work)
 
 ***
 
@@ -104,6 +106,13 @@ The User Administration is mainly focusing on managing the Users and their setti
 
 ***
 
+### Repository
+
+The Repositroy provides the functions to manipulate the data in the database. It is based on two classes: An AbstractRepository and the SqlAlchemyRepository. The abstract methods in the Abstract class are implemented in the SqlAlchemyRepository.
+
+![Repository_Class](https://github.com/HASKI-RAK/HASKI-Backend/assets/49634213/ad085697-d113-45c8-818f-a5546176cb3b)
+
+***
 
 ## Service Functions
 The service layer contains all relevant services, that work as a central controller for the system. The service layer consists only of functions, there is no class they belong to. Here is a list of the functions and its purpose:
@@ -224,5 +233,12 @@ The service layer contains all relevant services, that work as a central control
 | update_topic | uow, topic_id, lms_id, is_topic, parent_id, contains_le, name, university, created_by, created_at, last_updated | dict of class topic | This function updates the detailed information about a topic. |
 | update_user | uow, user_id, lms_user_id, name, university | dict of class user | This function updates the information about a user. |
 
+***
+
+## Unit of Work
+The Uniot of Work is for managing the connection to the database.
+
+![UoW_Class](https://github.com/HASKI-RAK/HASKI-Backend/assets/49634213/a439a005-1599-4eb5-97ad-af47b090cb26)
 
 ***
+
