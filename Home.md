@@ -31,3 +31,31 @@ Within the source files, there are scripts provided, that will help you to manag
 * db_setup.py: A python script, that will create the DB and its tables for you. You need to change the settings within both connect statements
 * validate_script.py: A python script,that will run pytest and pycodestyle for you to check locally if all criteria are accepted
 * setup/Table_Setup.sql: In here you can find the SQL Statements to create the DB tables
+
+***
+
+## Development Guidelines
+We will follow some Gudielines for the Development.
+These are:
+
+• We will use Python 3.10 for our development.
+
+• We will follow the Zen of Python.
+
+• We will write idiomatic python code and follow the PEP8 style guide.
+
+• For better code, we will use the library pycodestyle for linting.
+
+• We will use Flask for the overall creation of the backend.
+
+• We will create RESTful-APIs and document them with OAS 3.0.
+
+• We will use the pytest library for our TDD.
+
+• We will use TDD for all parts. No tests, no merge.
+
+• The used libraries will be saved in a requirements.txt file, so that everyone will be able to directly install the necessary parts.
+
+• Uses as many comments as necessary, as few as possible.
+
+• The naming (of variables, functions, classes, etc.) should be self-explaining.
