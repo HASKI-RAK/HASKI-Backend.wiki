@@ -1,7 +1,7 @@
 # HASKI Backend Documentation
 
 This is the documentation of the HASKI Backend.
-The HASKI Backend consists of a web app created via [Flask](https://flask.palletsprojects.com/en/2.3.x/) and provides the data and algorithms for the [HASKI project](https://haski-learning.de/).
+The HASKI Backend consists of a web app created via [Flask](https://flask.palletsprojects.com/en/2.3.x/) and provides the data and algorithms for the [HASKI project](https://haski-learning.de/). Please read the Readme for further details about requirements and installation.
 
 
 ***
