@@ -20,6 +20,7 @@ The HASKI Backend consists of a web app created via [Flask](https://flask.pallet
     * For usage as a docker container, please follow this [tutorial](https://towardsdatascience.com/how-to-run-postgresql-and-pgadmin-using-docker-3a6a8ae918b5)
 * For setting up the DB tables, please refer to the [scripts section](https://github.com/HASKI-RAK/HASKI-Backend/wiki#scripts)
 * Create an .env file in the HASKI Backend with the .env_template file for connecting your HASKI system and the DB
+* Enable Web-Services and REST Protocol in Moodle and generate a token for an admin user. 
 
 ***
 
